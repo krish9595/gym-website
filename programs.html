@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE PROGRAMS | APEX FORGE FITNESS</title>
+  <meta name="description" content="Discover our 7 high-end, biomechanically designed conditioning programs, from elite strength engineering to functional athletic longevity.">
+  <link rel="stylesheet" href="src/style.css">
+  <style>
+    .prog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      margin-top: 50px;
+    }
+    @media (max-width: 991px) {
+      .prog-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .prog-detail-card {
+      background-color: var(--card-surface);
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .prog-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-primary);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.5), 0 0 25px rgba(255, 90, 31, 0.05);
+    }
+    .prog-img-box {
+      height: 280px;
+      position: relative;
+      overflow: hidden;
+    }
+    .prog-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.6) contrast(1.1);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .prog-detail-card:hover .prog-img-box img {
+      transform: scale(1.05);
+    }
+    .prog-info-box {
+      padding: 40px;
+    }
+    .prog-metrics-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px 25px;
+      margin: 25px 0;
+      padding: 20px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .prog-metric {
+      display: flex;
+      flex-direction: column;
+    }
+    .prog-metric-lbl {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+    }
+    .prog-metric-val {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      color: var(--text-light);
+    }
+    .prog-benefits-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .prog-benefits-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .prog-benefits-list svg {
+      color: var(--accent-primary);
+      width: 16px;
+      height: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Skip to Content Accessibility Link -->
+  <a href="#main-content" style="position: absolute; top: -100px; left: 20px; z-index: 9999; transition: top 0.3s ease; padding: 15px 30px; background: var(--accent-primary); color: #fff; text-decoration: none; font-family: var(--font-heading); letter-spacing: 1px; border-radius: 4px; display: inline-flex;" onfocus="this.style.top='20px'" onblur="this.style.top='-100px'">Skip to Content</a>
+
+  <!-- Loading Preloader Overlay -->
+  <div class="loading-overlay" aria-hidden="true">
+    <div class="loading-logo">APEX <span>FORGE</span></div>
+    <div class="loading-bar-wrapper">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+
+  <!-- Custom Sleek Cursor Glow (Desktop Only) -->
+  <div class="custom-cursor-glow" aria-hidden="true"></div>
+
+  <!-- Fixed Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="APEX FORGE FITNESS Home">
+        <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;" aria-hidden="true">
+          <path d="M50 5L90 85H10L50 5Z" fill="url(#logoGrad)" />
+          <path d="M50 25L75 80H25L50 25Z" fill="#050505" />
+          <path d="M50 40L65 75H35L50 40Z" fill="url(#logoGrad)" />
+          <defs>
+            <linearGradient id="logoGrad" x1="10" y1="5" x2="90" y2="85" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FF5A1F" />
+              <stop offset="100%" stop-color="#F97316" />
+            </linearGradient>
+          </defs>
+        </svg>
+        APEX <span>FORGE</span>
+      </a>
+      <nav aria-label="Main Navigation Menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html" class="active">Programs</a>
+        <a href="personal-training.html">Bespoke Coaching</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="transformations.html">Transformations</a>
+        <a href="blog.html">Magazine</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="membership.html" class="btn btn-secondary" style="padding: 10px 24px; font-size: 0.95rem; display: none; @media (min-width: 992px) { display: inline-flex; }">Join Apex</a>
+    </div>
+  </header>
+
+  <!-- Semantic Main Content Wrapper -->
+  <main id="main-content">
+
+    <!-- Title Banner -->
+    <section class="section-padding" style="background: linear-gradient(180deg, rgba(5,5,5,0.4) 0%, #050505 100%), url('images/group_fitness.webp') center/cover no-repeat; height: 50vh; display: flex; align-items: flex-end; justify-content: center; position: relative;" aria-label="Banner">
+      <div class="hero-overlay" style="background: linear-gradient(0deg, #050505 0%, rgba(5,5,5,0.5) 100%);"></div>
+      <div class="container" style="text-align: center; margin-bottom: 40px; position: relative; z-index: 5;">
+        <span class="program-card-tag">Bespoke Blueprints</span>
+        <h1 style="font-size: clamp(3rem, 7vw, 6.5rem); line-height: 0.9;">ELITE TRAINING SYSTEMS</h1>
+        <p style="max-width: 600px; margin: 15px auto 0;">Explore the scientific protocols engineered to trigger extreme adaptation in strength, power, and metabolic drive.</p>
+      </div>
+    </section>
+
+    <!-- Programs Directory Grid -->
+    <section class="section-padding" style="background-color: var(--bg-primary);" aria-label="Programs Grid">
+      <div class="glowing-spotlight" style="top: 20%; left: -10%;"></div>
+      <div class="glowing-spotlight" style="bottom: 10%; right: -10%;"></div>
+      <div class="container">
+        <div class="prog-grid">
+          
+          <!-- Program 1: Strength Training -->
+          <div class="prog-detail-card reveal">
+            <div class="prog-img-box">
+              <img src="images/hero_deadlift.webp" alt="Athlete executing a heavy deadlift in a luxury fitness facility" width="650" height="280" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Power Engineering</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Strength Forge</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                An intense progressive overload system focused on mastering absolute neurological drive, motor unit recruitment, and heavy multi-joint mechanics.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">12 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">450 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">ADVANCED</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Strength Seekers</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Maximize compound lift metrics (1RM)</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Enhance bone density & joint integrity</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Optimize central nervous system drive</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Strength Forge</a>
+            </div>
+          </div>
+
+          <!-- Program 2: Muscle Building -->
+          <div class="prog-detail-card reveal reveal-delay-1">
+            <div class="prog-img-box">
+              <img src="images/athlete_male.webp" alt="Physique athlete training his back muscles" width="650" height="280" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Hypertrophy Protocols</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Muscle Architecture</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                Master-crafted muscle building using high mechanical tension, metabolic stress, and structured muscle fiber damage vectors to optimize muscular aesthetics.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">16 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">500 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">INTERMEDIATE</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Hypertrophy Seekers</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Target localized muscle hypertrophy</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Optimal mechanical loading pathways</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Structured periodization cycles</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Architecture</a>
+            </div>
+          </div>
+
+          <!-- Program 3: Fat Loss -->
+          <div class="prog-detail-card reveal">
+            <div class="prog-img-box">
+              <img src="images/athlete_female.webp" alt="Female athlete executing a heavy dumbbell row in a dark premium gym" width="650" height="280" loading="lazy" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Metabolic Remodeling</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Metabolic Shred</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                Adipose tissue reallocation paired with metabolic rate acceleration. Utilizes EPOC (excess post-exercise oxygen consumption) protocols to incinerate stubborn bodyfat.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">8 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">850 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">ADVANCED</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Fat Loss Clients</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Highly accelerated thermogenic burn</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Retain raw lean skeletal muscle mass</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Improve insulin sensitivity indexes</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Shred</a>
+            </div>
+          </div>
+
+          <!-- Program 4: CrossFit -->
+          <div class="prog-detail-card reveal reveal-delay-1">
+            <div class="prog-img-box">
+              <img src="images/group_fitness.webp" alt="Group functional training session under dim high-contrast overhead lighting" width="650" height="280" loading="lazy" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">High-Intensity Power</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Tactical CrossFit</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                Olympic lifting, functional gymnastics, high-velocity conditioning, and brutal workout of the day (WOD) grids built to maximize active physical workload capacity.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">Ongoing</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">750 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">ADVANCED</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Functional Athletes</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Functional muscular power thresholds</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Exceptional gymnastic agility</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Community competitive atmosphere</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Tactical CF</a>
+            </div>
+          </div>
+
+          <!-- Program 5: Athletic Conditioning -->
+          <div class="prog-detail-card reveal">
+            <div class="prog-img-box">
+              <img src="images/gym_interior.webp" alt="Sprint lane inside Apex Forge Fitness luxury club with glowing orange track indicators" width="650" height="280" loading="lazy" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Olympic Conditioning</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Functional Drive</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                Increase sprint velocities, vertical jumps, reaction coordinates, and dynamic kinetic chains. Elevates your peak physical athletic envelope.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">12 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">600 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">ADVANCED</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Active Competitors</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Dynamic athletic velocity</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Explosive plyometric vertical metrics</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Multi-planar kinetic stabilization</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Drive</a>
+            </div>
+          </div>
+
+          <!-- Program 6: Women's Fitness -->
+          <div class="prog-detail-card reveal reveal-delay-1">
+            <div class="prog-img-box">
+              <img src="images/athlete_female.webp" alt="Athletic female athlete holding focus during a strenuous training cycle" width="650" height="280" loading="lazy" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Bespoke Adaptation</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Bespoke Female Athlete</h2>
+              </div>
+            </div>
+            <div class="prog-info-box">
+              <p>
+                Bespoke strength engineering and posterior chain optimization custom-designed around female hormonal cycles, muscle loading capacities, and kinetic structures.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">12 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">480 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--accent-primary);">INTERMEDIATE</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Female Performers</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Deep athletic core & posterior power</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Align with natural hormonal phases</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Exceptional dynamic lean physique</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Bespoke FA</a>
+            </div>
+          </div>
+
+          <!-- Program 7: Senior Fitness -->
+          <div class="prog-detail-card reveal" style="grid-column: span 2; display: flex; flex-direction: row; @media (max-width: 991px) { grid-column: span 1; flex-direction: column; }">
+            <div class="prog-img-box" style="width: 50%; height: auto; min-height: 380px; @media (max-width: 991px) { width: 100%; min-height: 280px; }">
+              <img src="images/gym_interior.webp" alt="Empty clean luxury gym spaces inside Apex Forge Fitness club" style="height: 100%;" width="650" height="380" loading="lazy" />
+              <div class="program-card-grad"></div>
+              <div style="position: absolute; bottom: 30px; left: 40px; z-index: 3;">
+                <span class="program-card-tag">Longevity Protocols</span>
+                <h2 style="font-size: 2.2rem; margin-top: 10px;">Active Longevity Systems</h2>
+              </div>
+            </div>
+            <div class="prog-info-box" style="width: 50%; @media (max-width: 991px) { width: 100%; }">
+              <p>
+                Engineered for mature performers. Focusing on maintaining active structural joint lubrication, reversing skeletal bone mineral density loss, and ensuring peak daily functional agility.
+              </p>
+              <div class="prog-metrics-row">
+                <div class="prog-metric"><span class="prog-metric-lbl">Duration</span><span class="prog-metric-val">16 Weeks</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Target Burn</span><span class="prog-metric-val">300 kcal/hr</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Difficulty</span><span class="prog-metric-val" style="color: var(--color-success);">BEGINNER</span></div>
+                <div class="prog-metric"><span class="prog-metric-lbl">Audience</span><span class="prog-metric-val">Mature Performers</span></div>
+              </div>
+              <ul class="prog-benefits-list">
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Combat sarcopenia (muscle loss)</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Rebuild joint mobility & alignment</li>
+                <li><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Optimize dynamic balance and coordination</li>
+              </ul>
+              <a href="membership.html" class="btn btn-primary" style="width: 100%;">Enroll In Longevity</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Bottom Mobile CTA Bar -->
+  <div class="sticky-mobile-cta" aria-label="Mobile Navigation Quick Links">
+    <a href="contact.html" class="sticky-mobile-cta-btn secondary">Contact Coach</a>
+    <a href="membership.html" class="sticky-mobile-cta-btn primary">Join Now</a>
+  </div>
+
+  <!-- Footer -->
+  <footer aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="APEX FORGE FITNESS Home">
+            <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;" aria-hidden="true">
+              <path d="M50 5L90 85H10L50 5Z" fill="url(#logoGrad)" />
+              <path d="M50 25L75 80H25L50 25Z" fill="#050505" />
+              <path d="M50 40L65 75H35L50 40Z" fill="url(#logoGrad)" />
+            </svg>
+            APEX <span>FORGE</span>
+          </a>
+          <p>An elite luxury athletic training club. Engineering physical perfection, extreme mental resilience, and absolute hormonal optimization.</p>
+          <div class="app-download-box">
+            <a href="#" class="app-btn" aria-label="Download companion app on Apple App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C3.83 16.15 4.3 8.3 8.63 8.04c1.13.07 1.95.63 2.68.63.73 0 1.91-.71 3.4-.55 1.58.17 2.76.87 3.39 2.05-3.11 1.83-2.6 5.89.5 7.15-.65 1.63-1.57 3.01-2.55 3.96zM15.03 5c0-2.17 1.77-3.9 3.9-3.9.07 0 .14.01.2 0-.1 2.22-1.92 3.95-3.9 3.9-.11 0-.15 0-.2 0z"/></svg>
+              <div class="app-btn-text">
+                <span>Download on the</span>
+                <span>App Store</span>
+              </div>
+            </a>
+            <a href="#" class="app-btn" aria-label="Download companion app on Google Play Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.25c-.28 0-.5.22-.5.5v16.5c0 .28.22.5.5.5h.19l9.31-9.31L5.19 3.25H5zm2.19 0L16.5 12 7.19 21.25h9.56c.28 0 .5-.22.5-.5V3.75c0-.28-.22-.5-.5-.5H7.19z"/></svg>
+              <div class="app-btn-text">
+                <span>Get it on</span>
+                <span>Google Play</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Elite Classes</h4>
+          <ul>
+            <li><a href="programs.html">Strength Forge</a></li>
+            <li><a href="programs.html">Muscle Architecture</a></li>
+            <li><a href="programs.html">Fat Shredding Systems</a></li>
+            <li><a href="programs.html">Athletic Conditioning</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Club Navigation</h4>
+          <ul>
+            <li><a href="about.html">About The Legacy</a></li>
+            <li><a href="personal-training.html">Bespoke Coaching</a></li>
+            <li><a href="trainers.html">Elite Trainers</a></li>
+            <li><a href="membership.html">Packages & Calculator</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Subscribe To Apex Intel</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 15px;">Receive scientific workout insights and early onboarding availability alerts.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Apex Intel!'); this.reset();" aria-label="Newsletter Subscription Form">
+            <input type="email" class="newsletter-input" placeholder="Your executive email..." required aria-label="Executive email input" />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 APEX FORGE FITNESS. ALL RIGHTS RESERVED. EXCLUSIVITY REGISTERED.
+        </div>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="cookie.html">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>

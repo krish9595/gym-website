@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX FORGE FITNESS | Luxury Elite Training Club</title>
+  <meta name="description" content="Forge the body, build the mind. Apex Forge Fitness is an exclusive premium athletic training club offering elite conditioning, advanced training systems, and bespoke coaching.">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+
+  <!-- Skip to Content Accessibility Link -->
+  <a href="#main-content" style="position: absolute; top: -100px; left: 20px; z-index: 9999; transition: top 0.3s ease; padding: 15px 30px; background: var(--accent-primary); color: #fff; text-decoration: none; font-family: var(--font-heading); letter-spacing: 1px; border-radius: 4px; display: inline-flex;" onfocus="this.style.top='20px'" onblur="this.style.top='-100px'">Skip to Content</a>
+
+  <!-- Loading Preloader Overlay -->
+  <div class="loading-overlay" aria-hidden="true">
+    <div class="loading-logo">APEX <span>FORGE</span></div>
+    <div class="loading-bar-wrapper">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+
+  <!-- Custom Sleek Cursor Glow (Desktop Only) -->
+  <div class="custom-cursor-glow" aria-hidden="true"></div>
+
+  <!-- Fixed Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="APEX FORGE FITNESS Home">
+        <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;" aria-hidden="true">
+          <path d="M50 5L90 85H10L50 5Z" fill="url(#logoGrad)" />
+          <path d="M50 25L75 80H25L50 25Z" fill="#050505" />
+          <path d="M50 40L65 75H35L50 40Z" fill="url(#logoGrad)" />
+          <defs>
+            <linearGradient id="logoGrad" x1="10" y1="5" x2="90" y2="85" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FF5A1F" />
+              <stop offset="100%" stop-color="#F97316" />
+            </linearGradient>
+          </defs>
+        </svg>
+        APEX <span>FORGE</span>
+      </a>
+      <nav aria-label="Main Navigation Menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="personal-training.html">Bespoke Coaching</a>
+        <a href="trainers.html">Trainers</a>
+        <a href="membership.html">Membership</a>
+        <a href="transformations.html">Transformations</a>
+        <a href="blog.html">Magazine</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="membership.html" class="btn btn-secondary" style="padding: 10px 24px; font-size: 0.95rem; display: none; @media (min-width: 992px) { display: inline-flex; }">Join Apex</a>
+    </div>
+  </header>
+
+  <!-- Semantic Main Content Wrapper -->
+  <main id="main-content">
+    
+    <!-- Fullscreen Cinematic Hero -->
+    <section class="hero-section" aria-label="Introductory Hero Section">
+      <div class="hero-bg-wrapper">
+        <img src="images/hero_deadlift.webp" class="hero-bg" alt="Powerful athlete executing a heavy deadlift under dramatic orange rim lighting in a luxury gym environment" fetchpriority="high" width="1920" height="1080" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title reveal">
+          <span>FORGE THE BODY.</span>
+          <span class="highlight">BUILD THE MIND.</span>
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-1">
+          Elite training systems designed for people who refuse average results. Experience state-of-the-art facilities and world-class athletic mentors.
+        </p>
+        <div class="hero-buttons reveal reveal-delay-2">
+          <a href="transformations.html" class="btn btn-primary">
+            Start Transformation
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="programs.html" class="btn btn-secondary">Explore Programs</a>
+        </div>
+      </div>
+      <a href="#brand-intro" class="scroll-indicator" aria-label="Scroll down to brand introduction">
+        <span>Scroll Down</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- Brand Introduction Section -->
+    <section id="brand-intro" class="section-padding" style="background-color: var(--bg-primary);">
+      <div class="glowing-spotlight" style="top: 10%; left: -10%;"></div>
+      <div class="container grid-2">
+        <div class="reveal">
+          <span class="program-card-tag" style="background: rgba(255, 90, 31, 0.1); color: var(--accent-primary); border: 1px solid rgba(255, 90, 31, 0.2);">The Apex Standard</span>
+          <h2 style="margin-top: 15px;">WE DO NOT SELL MEMBERSHIPS. WE ENGINEER ELITE PHYSICAL CAPABILITY.</h2>
+          <p style="margin-bottom: 25px;">
+            APEX FORGE is not a local gym. It is a high-performance sanctuary engineered for athletes, executives, and high-achievers who understand that absolute physical strength is the foundation of cognitive supremacy.
+          </p>
+          <p style="margin-bottom: 30px;">
+            Our facility integrates premium biomechanical machines, state-of-the-art diagnostic platforms, and private wellness recovery pods, ensuring your time yields peak efficiency and results.
+          </p>
+          <a href="about.html" class="btn btn-secondary">Our Philosophy</a>
+        </div>
+        <div class="reveal reveal-delay-1" style="position: relative;">
+          <img src="images/gym_interior.webp" alt="Ultra-premium dark luxury gym interior with high-end designer weight machines and glowing accent lines" style="width: 100%; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.05); box-shadow: 0 20px 45px rgba(0,0,0,0.5);" width="650" height="430" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Programs Section -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid rgba(255, 255, 255, 0.03);">
+      <div class="glowing-spotlight" style="bottom: 5%; right: -10%;"></div>
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 60px;" class="reveal">
+          <span class="program-card-tag" style="background: rgba(255, 90, 31, 0.1); color: var(--accent-primary); border: 1px solid rgba(255, 90, 31, 0.2);">Scientific Conditioning</span>
+          <h2>ELITE TRAINING PROTOCOLS</h2>
+          <p>Bespoke blueprints designed by certified kinesiologists and sports nutritionists to drive unprecedented physique adaptation.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Card 1 -->
+          <div class="program-card-perspective reveal" onclick="location.href='programs.html'" tabindex="0" role="link" aria-label="View Strength Forge Program details">
+            <img src="images/hero_deadlift.webp" class="program-card-img" alt="Strength training conditioning visual" width="400" height="480" loading="lazy" />
+            <div class="program-card-grad"></div>
+            <div class="program-card-content">
+              <span class="program-card-tag">EXCLUSIVITY</span>
+              <h3>STRENGTH FORGE</h3>
+              <p class="program-card-desc">Advanced progressive overload protocols designed to maximize neural activation, bone density, and structural mechanical output.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="program-card-perspective reveal reveal-delay-1" onclick="location.href='programs.html'" tabindex="0" role="link" aria-label="View Athletic Drive Program details">
+            <img src="images/athlete_female.webp" class="program-card-img" alt="Athletic training conditioning visual" width="400" height="480" loading="lazy" />
+            <div class="program-card-grad"></div>
+            <div class="program-card-content">
+              <span class="program-card-tag">PERFORMANCE</span>
+              <h3>ATHLETIC DRIVE</h3>
+              <p class="program-card-desc">Olympic-standard speed, plyometric power, and functional capacity systems that elevate your active daily athletic headroom.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="program-card-perspective reveal reveal-delay-2" onclick="location.href='programs.html'" tabindex="0" role="link" aria-label="View Fat Reallocation Program details">
+            <img src="images/group_fitness.webp" class="program-card-img" alt="High intensity fat loss conditioning class visual" width="400" height="480" loading="lazy" />
+            <div class="program-card-grad"></div>
+            <div class="program-card-content">
+              <span class="program-card-tag">METABOLIC</span>
+              <h3>FAT REALLOCATION</h3>
+              <p class="program-card-desc">High-yield cardiovascular threshold intervals paired with thermogenic nutritional guidelines to permanently unlock low bodyfat percentage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Statistics Odometer Panel -->
+    <section class="section-padding" style="background-color: var(--bg-primary); border-top: 1px solid rgba(255, 255, 255, 0.03);" aria-label="Key Performance Indicators">
+      <div class="container grid-4">
+        <div class="stat-item reveal">
+          <div class="stat-number">15,000<span>+</span></div>
+          <div class="stat-label">Active Transformed Lives</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-number">50<span>+</span></div>
+          <div class="stat-label">Elite Certified Mentors</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-number">99.8<span>%</span></div>
+          <div class="stat-label">Coaching Retention Rate</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-number">3<span></span></div>
+          <div class="stat-label">Premium Coastal Locations</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Before/After Body Transformation Showcase -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid rgba(255, 255, 255, 0.03);">
+      <div class="glowing-spotlight" style="top: 20%; left: -20%;"></div>
+      <div class="container grid-2">
+        <div class="reveal">
+          <span class="program-card-tag" style="background: rgba(22, 197, 94, 0.1); color: var(--color-success); border: 1px solid rgba(22, 197, 94, 0.2);">Proven Results</span>
+          <h2 style="margin-top: 15px;">THE ANATOMY OF TRANSFORMATION</h2>
+          <p style="margin-bottom: 25px;">
+            Numbers do not lie, and neither does the mirror. Explore physical recomposition engineered by APEX FORGE elite trainers.
+          </p>
+          <p style="margin-bottom: 30px;">
+            Our proprietary client dashboard tracks sleep metrics, caloric thresholds, heart rate variability (HRV), and skeletal progression, matching clinical precision with raw workout intent. Drag the slider to witness real client transformation.
+          </p>
+          <a href="transformations.html" class="btn btn-primary">View Transformations</a>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="slider-wrapper" tabindex="0" aria-label="Interactive before and after sliding image visual. Use mouse or touch drags to slide.">
+            <div class="slider-label before-label">Before</div>
+            <div class="slider-label after-label">After 12 Weeks</div>
+            <!-- Before (Opaque on top, clipped) -->
+            <img src="images/athlete_male.webp" class="slider-img before" alt="Client physical frame before training protocol" style="filter: grayscale(1) brightness(0.65);" width="600" height="520" />
+            <!-- After (Revealed underneath) -->
+            <img src="images/athlete_male.webp" class="slider-img after" alt="Client athletic physique after 12 weeks of training" width="600" height="520" />
+            
+            <div class="slider-bar"></div>
+            <div class="slider-handle-button" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 17 3 12 8 7"></polyline><polyline points="16 17 21 12 16 7"></polyline></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury Trainer Preview Section -->
+    <section class="section-padding" style="background-color: var(--bg-primary); border-top: 1px solid rgba(255, 255, 255, 0.03);">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 60px;" class="reveal">
+          <span class="program-card-tag" style="background: rgba(255, 90, 31, 0.1); color: var(--accent-primary); border: 1px solid rgba(255, 90, 31, 0.2);">Elite Coaches</span>
+          <h2>MEET THE MENTORS</h2>
+          <p>Your journey is guided by highly decorated athletes, former competitive trainers, and human kinetic researchers.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="trainer-card reveal" onclick="location.href='trainers.html'" tabindex="0" role="link" aria-label="Meet Strength Coach Marcus Thorne">
+            <div class="trainer-card-img-box">
+              <img src="images/athlete_male.webp" class="trainer-card-img" alt="Elite Personal Trainer Marcus Thorne" width="650" height="420" loading="lazy" />
+              <div class="trainer-card-overlay"></div>
+              <div class="trainer-card-tags">
+                <span class="trainer-card-tag">12+ Yrs Exp</span>
+                <span class="trainer-card-tag">Strength Mechanics</span>
+              </div>
+            </div>
+            <div class="trainer-card-info">
+              <h3>Marcus Thorne</h3>
+              <span class="trainer-card-role">Lead Strength Coach & Biomechanist</span>
+            </div>
+          </div>
+
+          <div class="trainer-card reveal reveal-delay-1" onclick="location.href='trainers.html'" tabindex="0" role="link" aria-label="Meet Performance Director Elena Rostova">
+            <div class="trainer-card-img-box">
+              <img src="images/athlete_female.webp" class="trainer-card-img" alt="Elite Conditioning Trainer Elena Rostova" width="650" height="420" loading="lazy" />
+              <div class="trainer-card-overlay"></div>
+              <div class="trainer-card-tags">
+                <span class="trainer-card-tag">Olympic Assistant</span>
+                <span class="trainer-card-tag">HIIT Conditioning</span>
+              </div>
+            </div>
+            <div class="trainer-card-info">
+              <h3>Elena Rostova</h3>
+              <span class="trainer-card-role">Director of Athletic Performance</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;" class="reveal">
+          <a href="trainers.html" class="btn btn-secondary">Meet Entire Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Absolute Call-To-Action Banner -->
+    <section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid rgba(255, 255, 255, 0.03); overflow: hidden;">
+      <div class="glowing-spotlight" style="bottom: -20%; left: 30%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(255, 90, 31, 0.12) 0%, transparent 70%);"></div>
+      <div class="container reveal" style="text-align: center; max-width: 850px;">
+        <span class="program-card-tag" style="background: rgba(255, 90, 31, 0.1); color: var(--accent-primary); border: 1px solid rgba(255, 90, 31, 0.2);">Exclusivity Mandate</span>
+        <h2 style="font-size: clamp(2.5rem, 6vw, 5rem); margin-top: 20px; line-height: 1;">ARE YOU READY TO FORGE YOUR ULTIMATE PHYSIQUE?</h2>
+        <p style="margin: 20px auto 40px; max-width: 600px; font-size: 1.15rem;">
+          Spaces inside our elite roster are strictly capped to ensure absolute coach-client face time and facility exclusivity. Secure your onboarding slot today.
+        </p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn btn-primary">
+            Apply For Membership
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="membership.html" class="btn btn-secondary">View Packages</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Bottom Mobile CTA Bar -->
+  <div class="sticky-mobile-cta" aria-label="Mobile Navigation Quick Links">
+    <a href="contact.html" class="sticky-mobile-cta-btn secondary">Contact Coach</a>
+    <a href="membership.html" class="sticky-mobile-cta-btn primary">Join Now</a>
+  </div>
+
+  <!-- Massive Premium Footer -->
+  <footer aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="APEX FORGE FITNESS Home">
+            <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;" aria-hidden="true">
+              <path d="M50 5L90 85H10L50 5Z" fill="url(#logoGrad)" />
+              <path d="M50 25L75 80H25L50 25Z" fill="#050505" />
+              <path d="M50 40L65 75H35L50 40Z" fill="url(#logoGrad)" />
+            </svg>
+            APEX <span>FORGE</span>
+          </a>
+          <p>
+            An elite luxury athletic training club. Engineering physical perfection, extreme mental resilience, and absolute hormonal optimization.
+          </p>
+          <div class="app-download-box">
+            <a href="#" class="app-btn" aria-label="Download the companion app on Apple App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C3.83 16.15 4.3 8.3 8.63 8.04c1.13.07 1.95.63 2.68.63.73 0 1.91-.71 3.4-.55 1.58.17 2.76.87 3.39 2.05-3.11 1.83-2.6 5.89.5 7.15-.65 1.63-1.57 3.01-2.55 3.96zM15.03 5c0-2.17 1.77-3.9 3.9-3.9.07 0 .14.01.2 0-.1 2.22-1.92 3.95-3.9 3.9-.11 0-.15 0-.2 0z"/></svg>
+              <div class="app-btn-text">
+                <span>Download on the</span>
+                <span>App Store</span>
+              </div>
+            </a>
+            <a href="#" class="app-btn" aria-label="Download the companion app on Google Play Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.25c-.28 0-.5.22-.5.5v16.5c0 .28.22.5.5.5h.19l9.31-9.31L5.19 3.25H5zm2.19 0L16.5 12 7.19 21.25h9.56c.28 0 .5-.22.5-.5V3.75c0-.28-.22-.5-.5-.5H7.19z"/></svg>
+              <div class="app-btn-text">
+                <span>Get it on</span>
+                <span>Google Play</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Elite Classes</h4>
+          <ul>
+            <li><a href="programs.html">Strength Forge</a></li>
+            <li><a href="programs.html">Muscle Architecture</a></li>
+            <li><a href="programs.html">Fat Shredding Systems</a></li>
+            <li><a href="programs.html">Athletic Conditioning</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Club Navigation</h4>
+          <ul>
+            <li><a href="about.html">About The Legacy</a></li>
+            <li><a href="personal-training.html">Bespoke Coaching</a></li>
+            <li><a href="trainers.html">Elite Trainers</a></li>
+            <li><a href="membership.html">Packages & Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Subscribe To Apex Intel</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 15px;">Receive scientific workout insights and early onboarding availability alerts.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Apex Intel!'); this.reset();" aria-label="Newsletter Subscription Form">
+            <input type="email" class="newsletter-input" placeholder="Your executive email..." required aria-label="Executive email input" />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 APEX FORGE FITNESS. ALL RIGHTS RESERVED. EXCLUSIVITY REGISTERED.
+        </div>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="cookie.html">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
